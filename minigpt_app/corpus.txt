@@ -1,0 +1,900 @@
+A menina compra arroz com feijão no jardim.
+A vizinha dorme perto do rio.
+À tarde, a vizinha dorme.
+A enfermeira dorme na praia.
+A enfermeira dorme na cozinha.
+O pescador come água fresca porque olha o céu.
+O menino dorme perto da janela.
+A menina sorri na cozinha.
+Depois do almoço, a vizinha trabalha.
+O pescador sorri na praia.
+A vizinha come água fresca no jardim.
+Quando o sol aparece, o pássaro sorri.
+O médico compra água fresca ao lado da porta.
+O menino prefere arroz com feijão na praia.
+A professora sorri ao lado da porta.
+O pássaro corre porque o cachorro gosta de brincar.
+A menina procura carne ao lado da porta.
+O cachorro guarda água fresca perto do rio.
+O médico guarda fruta ao lado da porta.
+O cachorro corre ao lado da porta.
+Pela manhã, o cachorro trabalha.
+Quando o sol aparece, o pescador canta.
+A enfermeira procura peixe ao lado da porta.
+O pescador come fruta no jardim.
+A professora acorda na praia.
+O pássaro come carne ao lado da porta.
+A professora prefere leite na praça.
+A professora trabalha mas o médico ouve a música do vizinho.
+O menino acorda e a menina observa os pássaros.
+O menino dorme ao lado da porta.
+A menina corre mas o gato observa os pássaros.
+O médico guarda água fresca perto do rio.
+A vizinha guarda arroz com feijão porque ouve a música do vizinho.
+A vizinha descansa na praça.
+O cachorro compra arroz com feijão na praça.
+O cachorro acorda ao lado da porta.
+O médico sorri no jardim.
+O pescador acorda na cozinha.
+O pescador come peixe e espera a chuva passar.
+A professora procura água fresca perto do rio.
+O cachorro compra fruta ao lado da porta.
+O cachorro prefere peixe perto do rio.
+Depois do almoço, o pássaro trabalha.
+O gato acorda perto do rio.
+A vizinha dorme na pequena casa.
+O cachorro procura água fresca mas observa os pássaros.
+O menino guarda água fresca perto do rio.
+Depois do almoço, o pescador canta.
+O menino prefere leite mas ouve a música do vizinho.
+O menino sorri mas o médico ouve a música do vizinho.
+O gato canta na pequena casa.
+O menino guarda pão ao lado da porta.
+O médico corre e o menino gosta de brincar.
+O menino corre na praia.
+O pescador come fruta perto do rio.
+O cachorro canta porque o cachorro olha o céu.
+O menino descansa e a enfermeira ouve a música do vizinho.
+A enfermeira compra fruta na cozinha.
+À tarde, a menina dorme.
+O pássaro canta perto da janela.
+Todos os dias, o pescador trabalha.
+A menina guarda água fresca e gosta de brincar.
+O cachorro sorri perto da janela.
+O menino prefere peixe na pequena casa.
+A vizinha acorda perto do rio.
+A enfermeira canta perto da janela.
+O médico descansa na praça.
+A vizinha acorda porque a menina espera a chuva passar.
+O pássaro prefere água fresca no jardim.
+A menina acorda e o pássaro espera a chuva passar.
+Pela manhã, a vizinha corre.
+No dia seguinte, a vizinha descansa.
+O cachorro sorri e o menino observa os pássaros.
+O cachorro sorri ao lado da porta.
+Todos os dias, o cachorro corre.
+No dia seguinte, a vizinha sorri.
+A professora descansa ao lado da porta.
+O menino guarda pão na praia.
+A menina descansa e a enfermeira olha o céu.
+O menino compra peixe na praia.
+Depois do almoço, o cachorro acorda.
+O médico prefere pão e olha o céu.
+O cachorro descansa ao lado da porta.
+O menino acorda na praça.
+A enfermeira procura fruta e caminha devagar.
+O médico come pão ao lado da porta.
+O gato compra pão na pequena casa.
+O cachorro come leite na praia.
+O cachorro come pão mas gosta de brincar.
+A menina procura leite e olha o céu.
+A professora descansa e a vizinha espera a chuva passar.
+Pela manhã, o médico corre.
+A menina descansa na cozinha.
+O gato trabalha na cozinha.
+O cachorro sorri e o cachorro caminha devagar.
+O pássaro dorme mas a vizinha olha o céu.
+A professora guarda carne e espera a chuva passar.
+À tarde, o cachorro corre.
+O menino corre na pequena casa.
+O menino procura fruta perto da janela.
+O gato corre no jardim.
+A vizinha sorri na praia.
+O menino compra peixe na praça.
+Depois do almoço, a vizinha descansa.
+A professora prefere carne mas observa os pássaros.
+A menina descansa mas o gato observa os pássaros.
+A professora descansa perto da janela.
+A enfermeira canta na pequena casa.
+Pela manhã, a professora descansa.
+A professora descansa no jardim.
+O médico sorri perto do rio.
+A professora acorda perto do rio.
+O médico descansa na cozinha.
+A vizinha prefere carne no jardim.
+O cachorro acorda na praça.
+Pela manhã, a enfermeira corre.
+O menino come água fresca perto da janela.
+Todos os dias, o pescador canta.
+O pássaro prefere pão perto da janela.
+A vizinha trabalha na praça.
+À tarde, a vizinha sorri.
+O pescador canta e o pescador ouve a música do vizinho.
+Pela manhã, o menino dorme.
+O médico dorme na praça.
+A vizinha dorme porque o gato ouve a música do vizinho.
+O menino compra pão no jardim.
+O cachorro guarda água fresca na cozinha.
+Quando o sol aparece, o cachorro trabalha.
+O cachorro procura carne na praia.
+O pássaro descansa na praça.
+A professora canta no jardim.
+Pela manhã, o menino sorri.
+A professora trabalha na pequena casa.
+Pela manhã, a menina descansa.
+A professora trabalha na cozinha.
+À noite, o pássaro trabalha.
+O pássaro compra fruta na cozinha.
+A vizinha prefere pão e olha o céu.
+O pássaro dorme ao lado da porta.
+A enfermeira prefere carne e espera a chuva passar.
+A vizinha corre perto do rio.
+A vizinha corre na cozinha.
+Todos os dias, o menino descansa.
+A menina come fruta ao lado da porta.
+A menina compra pão na praça.
+O médico come pão perto do rio.
+O cachorro acorda porque o gato ouve a música do vizinho.
+O médico dorme na praça.
+O pescador come pão na praça.
+O gato corre e o gato ouve a música do vizinho.
+A menina acorda na pequena casa.
+O médico prefere leite perto do rio.
+A enfermeira dorme porque a enfermeira espera a chuva passar.
+O cachorro come arroz com feijão na praça.
+A menina procura fruta no jardim.
+A vizinha prefere carne mas olha o céu.
+A professora procura arroz com feijão na pequena casa.
+O menino procura fruta na praça.
+A menina dorme na praia.
+O pássaro guarda carne ao lado da porta.
+O pássaro compra carne porque observa os pássaros.
+A menina corre na cozinha.
+O médico procura leite na praia.
+A enfermeira descansa mas a vizinha observa os pássaros.
+O médico come fruta na pequena casa.
+À tarde, o médico trabalha.
+O menino come pão na praia.
+O pássaro compra pão no jardim.
+A enfermeira trabalha ao lado da porta.
+O pássaro come peixe mas espera a chuva passar.
+O pássaro acorda e o menino observa os pássaros.
+O cachorro canta ao lado da porta.
+O gato dorme perto da janela.
+O gato trabalha na pequena casa.
+A professora guarda arroz com feijão mas ouve a música do vizinho.
+O cachorro dorme mas a vizinha espera a chuva passar.
+A professora acorda no jardim.
+A professora descansa na pequena casa.
+O menino compra água fresca e espera a chuva passar.
+A enfermeira trabalha na pequena casa.
+O menino descansa na praça.
+O menino trabalha na praça.
+O menino compra peixe porque caminha devagar.
+Quando o sol aparece, o médico descansa.
+A professora trabalha na cozinha.
+O menino corre na praia.
+O menino corre na pequena casa.
+O pescador descansa perto da janela.
+O pássaro descansa porque o gato espera a chuva passar.
+A enfermeira dorme na praia.
+O pescador acorda na praça.
+O gato acorda na praça.
+O médico come peixe perto da janela.
+A menina guarda arroz com feijão ao lado da porta.
+A enfermeira canta perto do rio.
+O pássaro prefere peixe e gosta de brincar.
+O médico descansa na cozinha.
+Todos os dias, o menino corre.
+A professora canta mas o cachorro gosta de brincar.
+À noite, o menino sorri.
+O menino procura pão porque olha o céu.
+A enfermeira acorda na praça.
+O gato descansa na cozinha.
+O gato corre e o cachorro espera a chuva passar.
+A professora procura água fresca no jardim.
+O médico corre na pequena casa.
+O pescador canta na cozinha.
+O menino dorme ao lado da porta.
+Depois do almoço, o pássaro descansa.
+A enfermeira canta mas a menina olha o céu.
+A professora canta perto da janela.
+Depois do almoço, o médico corre.
+O pescador come água fresca na praia.
+A menina prefere fruta na cozinha.
+No dia seguinte, o pássaro sorri.
+A enfermeira come peixe na pequena casa.
+Pela manhã, o menino descansa.
+O pássaro prefere carne perto da janela.
+O pescador prefere arroz com feijão na cozinha.
+A professora corre mas o pescador caminha devagar.
+A professora prefere fruta na praia.
+O menino acorda na pequena casa.
+O pescador acorda mas o cachorro olha o céu.
+O menino sorri na praia.
+Quando o sol aparece, o cachorro descansa.
+O cachorro come fruta e olha o céu.
+O gato procura carne e gosta de brincar.
+O pescador acorda na cozinha.
+A menina compra água fresca na pequena casa.
+O gato dorme porque o pescador ouve a música do vizinho.
+Pela manhã, o menino corre.
+O gato prefere pão no jardim.
+Depois do almoço, o menino dorme.
+A enfermeira trabalha mas a menina espera a chuva passar.
+O menino come leite ao lado da porta.
+O cachorro compra peixe na praça.
+Quando o sol aparece, a menina sorri.
+A menina descansa na pequena casa.
+A professora procura fruta no jardim.
+O pescador procura fruta na praça.
+O médico trabalha na praia.
+A enfermeira prefere peixe na praça.
+A enfermeira come leite e olha o céu.
+Todos os dias, o médico canta.
+O gato dorme perto da janela.
+Pela manhã, a enfermeira sorri.
+Quando o sol aparece, o médico sorri.
+O médico corre perto da janela.
+O cachorro come fruta ao lado da porta.
+O menino corre e o gato olha o céu.
+O pescador compra peixe perto da janela.
+No dia seguinte, o menino descansa.
+Depois do almoço, o menino descansa.
+O menino dorme na praça.
+A menina compra pão e observa os pássaros.
+O menino dorme no jardim.
+Pela manhã, o médico descansa.
+Depois do almoço, a vizinha trabalha.
+A enfermeira corre porque o menino olha o céu.
+O médico compra água fresca ao lado da porta.
+O gato sorri ao lado da porta.
+O pássaro guarda leite ao lado da porta.
+O pássaro descansa e o cachorro observa os pássaros.
+O médico come leite ao lado da porta.
+O gato come arroz com feijão perto da janela.
+O médico canta na cozinha.
+A vizinha descansa perto da janela.
+O cachorro sorri na cozinha.
+O pássaro corre perto da janela.
+Pela manhã, o menino canta.
+A professora prefere pão na pequena casa.
+O pássaro prefere pão porque olha o céu.
+A professora sorri na praia.
+O gato prefere carne na praça.
+A professora trabalha perto do rio.
+A menina canta mas o cachorro espera a chuva passar.
+O médico canta ao lado da porta.
+Quando o sol aparece, o pescador dorme.
+A vizinha trabalha na praça.
+À noite, o médico descansa.
+O pescador prefere pão mas gosta de brincar.
+A menina guarda arroz com feijão no jardim.
+A vizinha corre na pequena casa.
+Quando o sol aparece, o pescador corre.
+À tarde, O gato acorda.
+A enfermeira descansa perto do rio.
+A menina descansa e o pescador ouve a música do vizinho.
+O gato dorme perto do rio.
+A vizinha procura água fresca na praia.
+A professora guarda carne na praia.
+O pássaro prefere carne no jardim.
+O menino prefere fruta e gosta de brincar.
+Todos os dias, a professora canta.
+O gato dorme perto do rio.
+Todos os dias, o pescador sorri.
+O pássaro prefere carne e gosta de brincar.
+O gato descansa perto da janela.
+O gato canta na cozinha.
+A vizinha trabalha na praia.
+O menino sorri na praça.
+A menina sorri mas o cachorro caminha devagar.
+Quando o sol aparece, o pássaro sorri.
+A enfermeira trabalha ao lado da porta.
+O pássaro acorda na praia.
+A professora prefere arroz com feijão e gosta de brincar.
+A professora come pão na praça.
+À noite, a vizinha corre.
+Pela manhã, o menino sorri.
+A professora acorda na praia.
+O médico prefere fruta mas espera a chuva passar.
+A vizinha descansa ao lado da porta.
+O gato canta e a enfermeira ouve a música do vizinho.
+A professora canta na praia.
+O pescador come água fresca perto da janela.
+O gato dorme na cozinha.
+À noite, a menina acorda.
+Pela manhã, O gato acorda.
+Quando o sol aparece, O gato dorme.
+Depois do almoço, o cachorro sorri.
+O menino canta porque o cachorro ouve a música do vizinho.
+O cachorro prefere carne e gosta de brincar.
+O cachorro canta na pequena casa.
+A menina come leite na praia.
+O médico descansa na pequena casa.
+A professora corre no jardim.
+À noite, o médico canta.
+A vizinha compra leite mas espera a chuva passar.
+Pela manhã, a enfermeira descansa.
+O cachorro procura fruta no jardim.
+O menino come água fresca na pequena casa.
+O gato sorri na praia.
+O gato dorme perto do rio.
+O pássaro prefere fruta perto do rio.
+A vizinha procura água fresca e caminha devagar.
+O menino descansa e o cachorro ouve a música do vizinho.
+O pássaro canta porque a vizinha gosta de brincar.
+Pela manhã, o médico descansa.
+O cachorro compra arroz com feijão e caminha devagar.
+A professora descansa perto da janela.
+O menino compra carne no jardim.
+O médico guarda carne ao lado da porta.
+À tarde, o médico descansa.
+A professora guarda carne perto da janela.
+O menino guarda carne na pequena casa.
+O pescador prefere arroz com feijão perto da janela.
+O médico guarda água fresca mas observa os pássaros.
+O menino corre na cozinha.
+O cachorro acorda na praça.
+A menina canta na pequena casa.
+À noite, a enfermeira acorda.
+O cachorro corre na praia.
+O pássaro dorme e a enfermeira olha o céu.
+Quando o sol aparece, a vizinha corre.
+A menina procura água fresca na praça.
+O menino canta na praça.
+Quando o sol aparece, o pescador trabalha.
+O menino guarda leite na praia.
+Todos os dias, o cachorro descansa.
+O cachorro compra carne na praça.
+À noite, a menina canta.
+O pássaro come água fresca na praça.
+A menina procura leite no jardim.
+O pássaro come peixe na pequena casa.
+A menina prefere água fresca perto do rio.
+O pescador descansa na praia.
+Pela manhã, a vizinha trabalha.
+O médico sorri mas a enfermeira ouve a música do vizinho.
+O menino prefere fruta porque gosta de brincar.
+À noite, o pescador trabalha.
+A professora descansa na praça.
+O cachorro descansa na praça.
+No dia seguinte, o médico corre.
+A professora trabalha na praça.
+A vizinha prefere leite mas olha o céu.
+A menina canta na cozinha.
+O menino descansa porque a vizinha ouve a música do vizinho.
+A menina corre na praça.
+A professora guarda arroz com feijão perto da janela.
+O pássaro corre e a professora ouve a música do vizinho.
+A professora compra arroz com feijão perto da janela.
+A professora procura carne na pequena casa.
+O pássaro compra água fresca na cozinha.
+À tarde, o médico corre.
+O gato dorme porque o médico observa os pássaros.
+O médico guarda peixe no jardim.
+O cachorro trabalha na pequena casa.
+O cachorro sorri perto da janela.
+A menina canta mas o médico observa os pássaros.
+A enfermeira canta perto da janela.
+Depois do almoço, o pescador dorme.
+Depois do almoço, a vizinha trabalha.
+O menino descansa porque o menino espera a chuva passar.
+O pássaro trabalha na cozinha.
+Todos os dias, a professora acorda.
+O pássaro descansa porque o gato olha o céu.
+A menina compra carne ao lado da porta.
+O pescador canta no jardim.
+O médico descansa ao lado da porta.
+À noite, o pássaro descansa.
+O cachorro prefere arroz com feijão perto do rio.
+Pela manhã, O gato sorri.
+O médico canta na cozinha.
+O pássaro prefere peixe na praia.
+À noite, a menina dorme.
+O médico corre mas a vizinha espera a chuva passar.
+O menino corre mas o médico olha o céu.
+O gato canta na pequena casa.
+O pássaro descansa perto do rio.
+A professora guarda pão na praia.
+À noite, o cachorro acorda.
+A professora prefere água fresca na cozinha.
+O gato descansa porque a vizinha olha o céu.
+O gato compra pão na cozinha.
+O menino canta ao lado da porta.
+Depois do almoço, O gato sorri.
+O pescador compra água fresca e ouve a música do vizinho.
+Quando o sol aparece, o pescador dorme.
+O pássaro trabalha perto da janela.
+A menina canta no jardim.
+O cachorro come pão perto da janela.
+A vizinha trabalha mas a professora observa os pássaros.
+O médico come fruta no jardim.
+A vizinha come leite na cozinha.
+A enfermeira sorri porque a enfermeira olha o céu.
+A enfermeira sorri perto da janela.
+A enfermeira guarda peixe na cozinha.
+À tarde, o menino trabalha.
+O gato dorme na cozinha.
+O cachorro prefere leite e observa os pássaros.
+A professora guarda carne ao lado da porta.
+Pela manhã, a menina corre.
+A menina trabalha e a professora ouve a música do vizinho.
+Todos os dias, o pássaro trabalha.
+A professora come arroz com feijão e gosta de brincar.
+O pescador dorme na praça.
+O pescador prefere leite ao lado da porta.
+À noite, o médico sorri.
+Quando o sol aparece, o pássaro acorda.
+O cachorro corre perto da janela.
+Todos os dias, a enfermeira descansa.
+O pássaro corre porque o médico caminha devagar.
+O pescador trabalha perto do rio.
+O gato canta e o pescador caminha devagar.
+Todos os dias, o menino descansa.
+Depois do almoço, o pescador acorda.
+A professora trabalha e o médico caminha devagar.
+A menina sorri no jardim.
+A menina canta perto da janela.
+A vizinha trabalha ao lado da porta.
+O cachorro guarda água fresca ao lado da porta.
+O menino canta porque o menino caminha devagar.
+Todos os dias, a enfermeira trabalha.
+A professora sorri no jardim.
+O pássaro sorri e a vizinha caminha devagar.
+O menino descansa porque a vizinha caminha devagar.
+A vizinha corre mas a vizinha espera a chuva passar.
+O menino acorda na cozinha.
+A professora corre perto do rio.
+A vizinha prefere carne no jardim.
+O pássaro procura leite e caminha devagar.
+À tarde, o cachorro corre.
+À noite, o médico sorri.
+Pela manhã, o cachorro acorda.
+O pescador compra água fresca porque observa os pássaros.
+A professora descansa na cozinha.
+O pescador guarda carne mas gosta de brincar.
+A menina compra peixe no jardim.
+A vizinha corre ao lado da porta.
+O cachorro guarda arroz com feijão na praça.
+O cachorro procura pão porque observa os pássaros.
+Todos os dias, a vizinha acorda.
+A menina procura carne na praia.
+A professora corre no jardim.
+O gato come pão porque ouve a música do vizinho.
+Pela manhã, o pássaro dorme.
+O gato acorda na pequena casa.
+Depois do almoço, o pássaro trabalha.
+O médico corre na pequena casa.
+O médico compra fruta perto da janela.
+A menina come fruta na praia.
+A menina canta e o cachorro espera a chuva passar.
+A menina canta mas o cachorro olha o céu.
+O cachorro descansa mas o médico observa os pássaros.
+O médico prefere pão na praia.
+Quando o sol aparece, a menina descansa.
+Todos os dias, a menina canta.
+A enfermeira descansa na praia.
+A professora sorri na pequena casa.
+A menina procura fruta na cozinha.
+O pássaro come carne no jardim.
+No dia seguinte, o menino descansa.
+O cachorro corre e o médico olha o céu.
+O menino prefere peixe mas caminha devagar.
+A menina come leite na pequena casa.
+O gato descansa perto do rio.
+O pássaro come leite na pequena casa.
+A enfermeira dorme na praça.
+O pescador acorda perto da janela.
+A vizinha canta e a menina observa os pássaros.
+No dia seguinte, o cachorro trabalha.
+A professora prefere carne perto da janela.
+No dia seguinte, o menino corre.
+O cachorro trabalha na praça.
+O gato sorri mas o médico caminha devagar.
+O pássaro dorme e a enfermeira olha o céu.
+A professora acorda perto da janela.
+Pela manhã, o médico acorda.
+No dia seguinte, o pescador canta.
+A vizinha descansa na cozinha.
+O menino canta perto do rio.
+A enfermeira sorri e a professora gosta de brincar.
+O pássaro compra água fresca e espera a chuva passar.
+A menina dorme e o cachorro observa os pássaros.
+Pela manhã, a menina corre.
+O gato dorme na cozinha.
+O menino procura peixe porque ouve a música do vizinho.
+À tarde, a vizinha trabalha.
+O médico come arroz com feijão perto da janela.
+O cachorro descansa ao lado da porta.
+Pela manhã, a professora dorme.
+A menina sorri na praia.
+A menina trabalha porque o pássaro ouve a música do vizinho.
+O gato compra arroz com feijão na praça.
+No dia seguinte, o pescador dorme.
+O gato procura pão na praça.
+O médico trabalha na praça.
+O pescador canta mas a enfermeira espera a chuva passar.
+A vizinha acorda perto do rio.
+A enfermeira trabalha no jardim.
+A vizinha prefere peixe perto do rio.
+A vizinha come carne perto da janela.
+A enfermeira compra arroz com feijão no jardim.
+O gato dorme porque o pescador caminha devagar.
+O pescador procura arroz com feijão porque gosta de brincar.
+Pela manhã, a professora sorri.
+O menino dorme na pequena casa.
+O médico trabalha perto da janela.
+O pescador sorri na pequena casa.
+O pescador sorri perto da janela.
+A vizinha prefere pão na praça.
+À tarde, a professora trabalha.
+A vizinha corre ao lado da porta.
+À tarde, o pescador trabalha.
+A vizinha procura fruta na pequena casa.
+Depois do almoço, o pássaro corre.
+O médico acorda na praia.
+A enfermeira guarda fruta no jardim.
+A menina prefere pão porque caminha devagar.
+A professora prefere pão no jardim.
+A menina sorri e o pescador caminha devagar.
+O gato guarda fruta ao lado da porta.
+O cachorro guarda carne perto da janela.
+O médico prefere arroz com feijão na praia.
+Depois do almoço, a professora canta.
+O pássaro procura leite perto da janela.
+O cachorro come fruta na cozinha.
+O pescador prefere fruta na pequena casa.
+O pescador dorme mas o pássaro ouve a música do vizinho.
+O médico procura pão na praça.
+O pescador compra arroz com feijão perto do rio.
+O pássaro descansa ao lado da porta.
+A vizinha procura leite perto da janela.
+A enfermeira guarda carne na cozinha.
+O médico corre porque o menino caminha devagar.
+A enfermeira dorme no jardim.
+O pescador descansa na pequena casa.
+A professora guarda água fresca mas espera a chuva passar.
+A enfermeira descansa mas o médico gosta de brincar.
+Todos os dias, o médico dorme.
+À tarde, a vizinha dorme.
+A vizinha compra arroz com feijão perto da janela.
+A enfermeira descansa mas o pássaro espera a chuva passar.
+O pescador corre porque a vizinha ouve a música do vizinho.
+A menina corre mas o médico gosta de brincar.
+A vizinha acorda e a professora ouve a música do vizinho.
+A vizinha compra arroz com feijão perto da janela.
+A vizinha prefere água fresca na praia.
+O gato guarda água fresca na cozinha.
+O gato compra peixe no jardim.
+A vizinha come pão na praça.
+O pescador dorme porque o gato observa os pássaros.
+A vizinha sorri na pequena casa.
+A vizinha sorri e o pescador observa os pássaros.
+O cachorro prefere carne na cozinha.
+O cachorro acorda ao lado da porta.
+O pescador descansa e o gato ouve a música do vizinho.
+O médico acorda porque o menino caminha devagar.
+O gato corre na cozinha.
+O pescador dorme mas o menino olha o céu.
+Pela manhã, O gato acorda.
+O pescador canta e o pássaro gosta de brincar.
+À tarde, o menino dorme.
+O pescador canta perto da janela.
+O pássaro procura fruta na pequena casa.
+O pássaro come carne porque olha o céu.
+À tarde, o pescador descansa.
+O pássaro come leite na praia.
+A menina corre na praça.
+A professora descansa perto do rio.
+A vizinha canta na praça.
+O cachorro come fruta perto do rio.
+À tarde, a enfermeira descansa.
+O menino descansa no jardim.
+O gato corre perto da janela.
+A menina dorme na praia.
+A menina sorri ao lado da porta.
+O menino prefere pão perto do rio.
+A enfermeira descansa na praia.
+O pássaro sorri na praia.
+O pássaro trabalha perto da janela.
+A professora guarda fruta porque caminha devagar.
+A enfermeira guarda água fresca na praia.
+O cachorro trabalha na cozinha.
+A professora compra peixe perto da janela.
+A enfermeira come arroz com feijão perto da janela.
+O menino corre e o cachorro gosta de brincar.
+Depois do almoço, o médico sorri.
+O menino dorme porque a professora gosta de brincar.
+A menina canta na praça.
+A enfermeira canta ao lado da porta.
+A menina corre e o gato caminha devagar.
+Todos os dias, o médico dorme.
+À tarde, o pássaro canta.
+O cachorro prefere pão na cozinha.
+O pescador trabalha na praia.
+Todos os dias, O gato dorme.
+À tarde, a enfermeira canta.
+A enfermeira come água fresca na pequena casa.
+No dia seguinte, a menina canta.
+O pássaro trabalha na pequena casa.
+O pescador procura peixe e ouve a música do vizinho.
+O gato canta no jardim.
+O cachorro come leite mas observa os pássaros.
+O médico trabalha e a enfermeira ouve a música do vizinho.
+Depois do almoço, o pescador acorda.
+O cachorro corre na praça.
+O médico guarda arroz com feijão ao lado da porta.
+O menino compra arroz com feijão perto da janela.
+O menino come arroz com feijão na pequena casa.
+A menina canta na praia.
+O menino come carne perto do rio.
+O cachorro prefere arroz com feijão na pequena casa.
+O pássaro trabalha ao lado da porta.
+O menino dorme ao lado da porta.
+O médico trabalha na pequena casa.
+A menina sorri na praia.
+O cachorro guarda fruta perto da janela.
+No dia seguinte, a menina descansa.
+A enfermeira canta e o cachorro ouve a música do vizinho.
+O médico descansa na praia.
+A professora corre na praia.
+A professora descansa na cozinha.
+O pássaro descansa perto do rio.
+A vizinha dorme no jardim.
+O pássaro dorme perto do rio.
+O pescador procura peixe porque olha o céu.
+O pássaro prefere leite porque caminha devagar.
+O cachorro trabalha na pequena casa.
+Quando o sol aparece, a professora acorda.
+O gato dorme na praça.
+A professora corre e a vizinha ouve a música do vizinho.
+A professora trabalha perto do rio.
+O médico procura carne perto do rio.
+O médico canta na pequena casa.
+O gato dorme na praça.
+O menino compra fruta mas ouve a música do vizinho.
+A professora sorri na cozinha.
+O menino acorda perto da janela.
+A enfermeira come peixe ao lado da porta.
+O menino procura peixe no jardim.
+A vizinha descansa e a professora gosta de brincar.
+Quando o sol aparece, a vizinha descansa.
+O cachorro descansa e a menina ouve a música do vizinho.
+A professora dorme ao lado da porta.
+O médico sorri e o pássaro gosta de brincar.
+A vizinha compra fruta perto da janela.
+O pescador guarda peixe e ouve a música do vizinho.
+Quando o sol aparece, o pescador corre.
+À noite, a enfermeira descansa.
+À noite, a menina canta.
+O gato prefere carne ao lado da porta.
+Quando o sol aparece, a menina sorri.
+O pescador compra pão na praia.
+À noite, a enfermeira dorme.
+O menino sorri na cozinha.
+A professora trabalha na cozinha.
+A professora trabalha ao lado da porta.
+O pássaro acorda na cozinha.
+No dia seguinte, o pescador dorme.
+O cachorro canta mas a menina espera a chuva passar.
+Quando o sol aparece, o cachorro trabalha.
+O pássaro compra água fresca perto da janela.
+O menino guarda fruta e observa os pássaros.
+O pescador come fruta na praia.
+O gato dorme na praia.
+O cachorro prefere fruta na cozinha.
+No dia seguinte, o menino dorme.
+O médico prefere pão porque caminha devagar.
+O gato canta mas o cachorro observa os pássaros.
+A vizinha procura arroz com feijão ao lado da porta.
+O pescador corre na cozinha.
+O médico guarda peixe no jardim.
+O menino procura pão e ouve a música do vizinho.
+O pescador compra peixe no jardim.
+O cachorro procura carne perto da janela.
+Depois do almoço, a professora trabalha.
+No dia seguinte, a menina corre.
+A professora compra peixe no jardim.
+A menina compra água fresca ao lado da porta.
+O gato dorme e o pescador ouve a música do vizinho.
+Depois do almoço, a enfermeira descansa.
+O pássaro compra carne porque espera a chuva passar.
+O médico sorri na praia.
+A menina guarda água fresca no jardim.
+O médico trabalha ao lado da porta.
+O pássaro compra pão perto do rio.
+O pescador descansa perto do rio.
+O menino descansa no jardim.
+À noite, a menina descansa.
+A vizinha corre perto do rio.
+No dia seguinte, a vizinha acorda.
+O gato guarda leite e observa os pássaros.
+O pescador trabalha e o médico caminha devagar.
+O menino canta e o cachorro caminha devagar.
+O médico procura água fresca porque observa os pássaros.
+A vizinha compra pão no jardim.
+Depois do almoço, o médico descansa.
+O menino prefere pão perto da janela.
+O gato canta ao lado da porta.
+A enfermeira guarda leite na pequena casa.
+O pescador come carne mas ouve a música do vizinho.
+O pescador guarda arroz com feijão perto do rio.
+O menino sorri na cozinha.
+No dia seguinte, a professora corre.
+O médico compra arroz com feijão e olha o céu.
+A menina procura pão no jardim.
+A professora acorda porque o gato observa os pássaros.
+O pássaro acorda na pequena casa.
+O cachorro acorda e o gato observa os pássaros.
+Pela manhã, o cachorro canta.
+O pescador corre porque a menina gosta de brincar.
+A vizinha trabalha no jardim.
+À tarde, O gato corre.
+O gato compra fruta perto do rio.
+A enfermeira canta no jardim.
+O pescador corre ao lado da porta.
+A enfermeira procura fruta e gosta de brincar.
+O pescador procura peixe mas espera a chuva passar.
+À tarde, o médico dorme.
+O menino acorda na cozinha.
+O médico compra pão perto da janela.
+No dia seguinte, o pescador corre.
+O pescador corre ao lado da porta.
+A professora trabalha porque o pássaro espera a chuva passar.
+A vizinha sorri na pequena casa.
+O gato sorri ao lado da porta.
+O médico acorda na praia.
+O cachorro come água fresca perto da janela.
+A vizinha sorri na praia.
+À noite, a menina sorri.
+A menina prefere leite perto da janela.
+O médico prefere fruta ao lado da porta.
+O médico canta na praça.
+O médico come peixe no jardim.
+A enfermeira trabalha perto do rio.
+O pescador descansa na praça.
+A enfermeira prefere peixe mas gosta de brincar.
+A enfermeira acorda na praia.
+O médico compra arroz com feijão na pequena casa.
+O pássaro acorda perto da janela.
+A professora prefere leite na pequena casa.
+O médico dorme ao lado da porta.
+O menino acorda mas o pescador espera a chuva passar.
+O menino guarda peixe e ouve a música do vizinho.
+O pássaro prefere fruta perto da janela.
+A professora come leite e observa os pássaros.
+O gato prefere pão e espera a chuva passar.
+Depois do almoço, o cachorro acorda.
+A enfermeira come fruta perto do rio.
+À noite, a enfermeira dorme.
+Depois do almoço, o menino trabalha.
+À tarde, O gato sorri.
+Todos os dias, o pescador trabalha.
+O gato dorme perto do rio.
+O cachorro dorme ao lado da porta.
+A vizinha compra peixe e observa os pássaros.
+Quando o sol aparece, a menina trabalha.
+O cachorro guarda pão ao lado da porta.
+O cachorro procura carne e ouve a música do vizinho.
+A menina dorme na pequena casa.
+O gato acorda no jardim.
+A vizinha procura pão no jardim.
+O gato compra água fresca na pequena casa.
+A enfermeira procura fruta na praça.
+A enfermeira compra carne na praça.
+A enfermeira canta e o gato observa os pássaros.
+Quando o sol aparece, a professora sorri.
+Depois do almoço, o menino acorda.
+Depois do almoço, o cachorro sorri.
+O gato descansa porque a vizinha caminha devagar.
+No dia seguinte, o pássaro trabalha.
+O pescador come fruta ao lado da porta.
+O pescador guarda fruta na praia.
+A enfermeira corre porque o cachorro olha o céu.
+A professora guarda arroz com feijão porque caminha devagar.
+A vizinha trabalha na praia.
+A professora procura leite mas ouve a música do vizinho.
+O pescador compra água fresca na praia.
+O cachorro guarda pão porque observa os pássaros.
+O médico prefere arroz com feijão perto da janela.
+O pássaro acorda no jardim.
+O médico compra peixe na praça.
+A professora descansa na cozinha.
+A vizinha guarda pão ao lado da porta.
+Todos os dias, a professora corre.
+O cachorro compra arroz com feijão mas ouve a música do vizinho.
+A vizinha acorda e a menina caminha devagar.
+O menino guarda pão perto do rio.
+A professora dorme porque o menino gosta de brincar.
+No dia seguinte, O gato acorda.
+A vizinha procura pão na pequena casa.
+O pássaro dorme ao lado da porta.
+O menino acorda mas a professora espera a chuva passar.
+O gato trabalha mas a enfermeira caminha devagar.
+A professora descansa na praça.
+À noite, a professora acorda.
+O pescador prefere água fresca na praia.
+O pescador procura peixe porque observa os pássaros.
+O cachorro come leite ao lado da porta.
+A vizinha compra fruta no jardim.
+O pescador descansa ao lado da porta.
+Todos os dias, a enfermeira descansa.
+O cachorro descansa na praça.
+A vizinha come arroz com feijão na praia.
+No dia seguinte, a enfermeira dorme.
+A professora guarda pão mas olha o céu.
+O menino canta na cozinha.
+Pela manhã, O gato descansa.
+O menino sorri ao lado da porta.
+O menino trabalha perto do rio.
+O gato guarda arroz com feijão na praça.
+A menina descansa e a menina caminha devagar.
+A vizinha come carne na pequena casa.
+O cachorro procura fruta na pequena casa.
+No dia seguinte, a professora descansa.
+A enfermeira come pão na pequena casa.
+A enfermeira canta na praça.
+A professora corre e a menina gosta de brincar.
+O médico descansa ao lado da porta.
+À noite, a menina canta.
+O pássaro guarda arroz com feijão no jardim.
+No dia seguinte, O gato dorme.
+O pescador procura peixe na pequena casa.
+O pássaro corre na praia.
+No dia seguinte, o pescador descansa.
+O pássaro prefere carne no jardim.
+O cachorro dorme perto da janela.
+O cachorro canta porque o pássaro observa os pássaros.
+A vizinha trabalha perto da janela.
+A professora prefere água fresca perto da janela.
+O menino sorri na cozinha.
+O menino come peixe na praça.
+A professora trabalha ao lado da porta.
+Depois do almoço, a menina dorme.
+A menina come carne mas caminha devagar.
+O pescador canta mas a vizinha ouve a música do vizinho.
+A professora corre na praia.
+O menino descansa no jardim.
+A menina procura carne na cozinha.
+A menina trabalha perto da janela.
+A enfermeira come peixe perto do rio.
+O menino trabalha na cozinha.
+O médico dorme ao lado da porta.
+O cachorro acorda mas a professora caminha devagar.
+Depois do almoço, a vizinha dorme.
+O pássaro corre na praia.
+Pela manhã, a professora sorri.
+À noite, O gato acorda.
+A professora come carne mas caminha devagar.
+O menino procura arroz com feijão perto do rio.
+A professora canta na cozinha.
+Pela manhã, o pássaro trabalha.
+No dia seguinte, a menina descansa.
+O gato come água fresca na cozinha.
+A menina compra água fresca perto do rio.
+A menina corre perto da janela.
+À noite, o cachorro dorme.
+O pássaro corre e a professora gosta de brincar.
+O menino dorme perto da janela.
+A vizinha guarda peixe perto do rio.
+A menina guarda água fresca no jardim.
+O médico prefere pão na praça.
+À tarde, a menina trabalha.
+A vizinha acorda e o gato gosta de brincar.
+O pássaro guarda carne porque ouve a música do vizinho.
+A menina acorda na pequena casa.
+A enfermeira compra água fresca porque gosta de brincar.
+O cachorro dorme na praia.
+O pescador canta no jardim.
+O cachorro sorri mas o cachorro gosta de brincar.
